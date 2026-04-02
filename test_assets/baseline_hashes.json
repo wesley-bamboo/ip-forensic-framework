@@ -1,0 +1,26 @@
+{
+  "image": "test_disk.dd",
+  "path": "/home/kali/ip-forensic-framework/test_assets/test_disk.dd",
+  "sha256": "9f128674a1569fffdbdc4a1d9a6a1cba68dfaf2033bf67867feab92696a3dc32",
+  "md5": "1609a4158ea7f6708b80fc7a14505ec8",
+  "size_mb": 64,
+  "created_at": "2026-04-02T16:42:25.920555+00:00",
+  "live_files": [
+    "clean_logo.jpg",
+    "public_domain_art.jpg",
+    "watermark_free.png",
+    "banner_design.jpg",
+    "logo_v2.jpg",
+    "graphic_asset.jpg",
+    "icon_set.png",
+    "license_terms.pdf",
+    "design_brief.pdf",
+    "asset_catalog.pdf"
+  ],
+  "deleted_files": [
+    "original_draft_v1.jpg",
+    "source_watermarked.jpg",
+    "confidential_contract.pdf"
+  ],
+  "notes": "Synthetic FAT32 disk image for COMP4500 forensic framework testing. Contains clean and suspicious JPEG/PNG/PDF files. Three files were written then deleted \u2014 recoverable via Scalpel/MagicRescue."
+}

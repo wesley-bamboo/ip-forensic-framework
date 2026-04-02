@@ -1,0 +1,8 @@
+# Generated at runtime — do not commit
+test_assets/test_disk.dd
+test_assets/*.dd
+report/run_*/
+__pycache__/
+*.pyc
+carve/magicrescue_recipes/
+audit/scalpel.conf
