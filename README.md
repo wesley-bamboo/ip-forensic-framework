@@ -8,8 +8,7 @@
 ## Overview
 
 A fully automated forensic pipeline that audits digital design assets claimed to
-be in the public domain for both legal compliance and security risks, implementing
-every tool and workflow recommended by the course instructor.
+be in the public domain for both legal compliance and security risks.
 
 ### Tools Implemented
 
