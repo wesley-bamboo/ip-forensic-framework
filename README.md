@@ -250,9 +250,3 @@ report/run_20260401_120000/
 ```
 
 ---
-
-## Ethical Notice
-
-All experiments were conducted in a controlled environment using synthetic test data.
-No real-world systems, users, or data were affected. All tools were used in accordance
-with COMP4500 course ethical guidelines and responsible disclosure practices.
